@@ -1,0 +1,5 @@
+employee_id,trip_id,type,start_date,end_date,origin,destination,distance_km,nights,amount,currency
+E101,T001,flight,2026-04-05,2026-04-05,BLR,DEL,1740,,12000,INR
+E102,T002,hotel,2026-04-08,2026-04-10,Delhi,, ,2,9000,INR
+E103,T003,ground,2026-04-12,2026-04-12,Office,Airport,35,,2500,INR
+E104,T004,flight,bad-date,2026-04-15,,BOM,, ,15000,INR

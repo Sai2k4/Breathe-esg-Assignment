@@ -1,0 +1,5 @@
+Belegdatum,Werks,Material,Kurztext,Menge,ME,Belegart,Kostenstelle
+12.04.2026,DE01,DIESEL-001,Diesel fuel,1200,L,WA,CC100
+2026-04-14,IN02,PETROL-002,Petrol fuel,350,litre,WA,CC200
+14/04/2026,,DIESEL-003,Diesel fuel,999999,L,WA,CC300
+bad-date,IN03,DIESEL-004,Diesel fuel,500,unknown,WA,CC400

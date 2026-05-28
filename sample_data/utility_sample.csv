@@ -1,0 +1,5 @@
+account_number,meter_id,site,billing_start,billing_end,usage,unit,tariff
+ACC-001,MTR-1001,Plant A,2026-04-01,2026-04-30,45000,kWh,HT Industrial
+ACC-002,MTR-1002,Warehouse B,2026-04-01,2026-04-30,12000,KWH,Commercial
+ACC-003,MTR-1003,,2026-04-01,2026-04-30,8000,kWh,Commercial
+ACC-004,MTR-1004,Plant C,2026-04-01,bad-date,-100,kWh,Industrial
